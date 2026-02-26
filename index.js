@@ -15,6 +15,10 @@ const PORT = 3000
 
 initializedDatabase()
 
+app.get("/", (req, res) => {
+  res.send("Clyora API is running...");
+});
+
 // CART
 // Fetch all products:
 app.get("/cart", async (req, res) => {
